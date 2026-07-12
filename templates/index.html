@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+{% load static %}
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Al Huda Online Quran Academy</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+</head>
+<body>
+<!-- ===== Header ===== -->
+<header>
+    <nav class="navbar">
+        <div class="logo">
+            <a href="#">
+            <h2>Al Huda Online Quran Academy</h2>
+            </a>
+        </div>
+
+        <ul class="nav-links">
+             <li><a href="#">Home</a></li>
+             <li><a href="#about">About</a></li>
+             <li><a href="#courses">Courses</a></li>
+             <li><a href="#pricing">Pricing</a></li>
+             <li><a href="#contact">Contact</a></li>
+             <li>
+                   <a href="#trial" class="trial-nav-btn">
+                       Book Free Trial
+                    </a>
+             </li>
+        </ul>
+        <div class="menu-toggle">
+               <i class="fa-solid fa-bars"></i>
+        </div>
+    </nav>
+</header>
+
+{% if messages %}
+    {% for message in messages %}
+        <div class="success-message">
+            {{ message }}
+        </div>
+    {% endfor %}
+{% endif %}
+            
+<!-- ===== Hero Section ===== -->
+<section class="hero">
+
+    <div class="hero-content">
+
+        <h1>Learn Quran, Sunnah & Islamic Knowledge</h1>
+
+        <p>
+            Build a strong Islamic foundation through Quran recitation, Tajweed, Hifz,
+            Islamic Studies, Duas, and Islamic manners with qualified female teachers.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#trial" class="btn-primary">
+                Book Free Trial Class
+            </a>
+
+            <a href="https://wa.me/923164064700"
+               target="_blank"
+               class="btn-whatsapp">
+
+                <i class="fa-brands fa-whatsapp"></i>
+                Chat on WhatsApp
+
+            </a>
+
+        </div>
+
+    </div>
+
+
+</section>       
+<!-- ===== About Section ===== -->
+
+<section id="about" data-aos="fade-up" class="about">
+
+    <div class="about-container">
+
+        <div class="about-text">
+
+            <h2>About Our Academy</h2>
+
+            <p>
+                Al Huda Online Quran Academy provides quality online Quran education for children and adults worldwide. Our experienced female Quran teachers help students learn Noorani Qaida, Nazra Quran, Tajweed, Hifz-ul-Quran, Quran Translation and Islamic Studies in a friendly and comfortable environment.
+            </p>
+
+            <a href="#" class="btn-primary">
+                Join Free Trial
+            </a>
+
+        </div>
+
+        <div class="about-image">
+
+            <img src="{% static 'image/image.png.png' %}" alt="About Quran Academy">
+        </div>
+
+    </div>
+
+</section>
+<!-- ===== Courses Section ===== -->
+
+<section id="courses" data-aos="fade-up" class="courses">
+
+    <h2>Our Courses</h2>
+
+    <div class="course-container">
+
+        <div class="course-card">
+            <h3><i class="fa-solid fa-book-quran"></i>Noorani Qaida</h3>
+            <p>Learn Arabic letters and pronunciation from the beginning.</p>
+        </div>
+
+        <div class="course-card">
+            <h3><i class="fa-solid fa-quran"></i>Nazra Quran</h3>
+            <p>Read the Holy Quran fluently with correct pronunciation.</p>
+        </div>
+
+        <div class="course-card">
+            <h3><i class="fa-solid fa-microphone-lines"></i> Tajweed</h3>
+            <p>Learn the rules of Tajweed with experienced female teachers.</p>
+        </div>
+
+        <div class="course-card">
+            <h3><i class="fa-solid fa-brain"></i>Hifz-ul-Quran</h3>
+            <p>Memorize the Holy Quran with daily revision plans.</p>
+        </div>
+
+        <div class="course-card">
+            <h3><i class="fa-solid fa-language"></i>Quran Translation</h3>
+            <p>Understand the meaning of the Quran in a simple way.</p>
+        </div>
+
+        <div class="course-card">
+            <h3><i class="fa-solid fa-mosque"></i>Islamic Studies</h3>
+            <p>Learn Duas, Hadith, Islamic manners and daily Sunnahs.</p>
+        </div>
+
+    </div>
+
+</section>
+<section class="counter-section">
+
+    <div class="counter-box">
+        <h2 class="counter" data-target="500">0</h2>
+        <p>Students</p>
+    </div>
+
+    <div class="counter-box">
+        <h2 class="counter" data-target="20">0</h2>
+        <p>Qualified Teachers</p>
+    </div>
+
+    <div class="counter-box">
+        <h2 class="counter" data-target="15">0</h2>
+        <p>Countries</p>
+    </div>
+
+</section>
+<!-- ===== Why Choose Us ===== -->
+
+<section class="why-us">
+
+    <h2>Why Choose Al Huda Online Quran Academy?</h2>
+
+    <div class="why-container">
+
+        <div class="why-card">
+            <h3>👩 Qualified Female Teachers</h3>
+            <p>Experienced and friendly female Quran teachers for sisters and children.</p>
+        </div>
+
+        <div class="why-card">
+            <h3>🌍 Worldwide Classes</h3>
+            <p>Online Quran classes for students living in Pakistan, UK, USA, Canada and Australia.</p>
+        </div>
+
+        <div class="why-card">
+            <h3>🕒 Flexible Timings</h3>
+            <p>Choose class timings that fit your daily routine.</p>
+        </div>
+
+        <div class="why-card">
+            <h3>🎓 One Free Trial Class</h3>
+            <p>Start with a free trial class before enrolling.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ===== Trial Booking Section ===== -->
+
+<section id="trial" class="trial-section">
+
+    <h2>Book Your Free Trial Class</h2>
+
+    <p>
+        Fill out the form below and our team will contact you shortly.
+    </p>
+
+    <form method="POST" class="trial-form">
+
+        {% csrf_token %}
+
+        <input type="hidden" name="form_type" value="trial">
+
+        <div class="form-grid">
+
+            <input type="text" name="name" placeholder="Full Name" required>
+
+            <input type="email" name="email" placeholder="Email Address" required>
+
+            <input type="text" name="phone" placeholder="WhatsApp Number" required>
+
+            <input type="text" name="country" placeholder="Country" required>
+             <select name="course" required>
+                <option value="">Select Course</option>
+                <option>Noorani Qaida</option>
+                <option>Nazra Quran</option>
+                <option>Tajweed</option>
+                <option>Hifz-ul-Quran</option>
+                <option>Islamic Studies</option>
+            </select>
+
+            <input type="text"
+                   name="preferred_time"
+                   placeholder="Preferred Class Time">
+
+        </div>
+
+        <button type="submit" class="trial-btn">
+            Book Free Trial
+        </button>
+
+    </form>
+
+</section>
+
+<!-- ===== Pricing Section ===== -->
+
+<section id="pricing" data-aos="zoom-in" class="pricing">
+
+    <h2>Launch Offer - Fee Plans</h2>
+
+    <p class="pricing-text">
+        Start your Quran learning journey with our affordable introductory plans.
+    </p>
+
+    <div class="pricing-container">
+
+        <div class="price-card">
+            
+            <h3>🆓 Free Trial</h3>
+            <h1>FREE</h1>
+
+            <p>✔ One Free Trial Class</p>
+            <p>✔ Meet Your Teacher</p>
+            <p>✔ Class Assessment</p>
+
+            <a href="https://wa.me/923164064700" class="btn-primary">
+                Book Now
+            </a>
+        </div>
+
+        <div class="price-card featured">
+            <span class="badge">Most Popular</span>
+            <h3>🌱 Starter</h3>
+            <h1>$20 / Month</h1>
+
+            <p>✔ 8 Live Classes</p>
+            <p>✔ 30 Minutes Each</p>
+            <p>✔ Female Quran Teacher</p>
+            <p>✔ Flexible Timing</p>
+        </div>
+
+        <div class="price-card">
+            <h3>⭐ Standard</h3>
+            <h1>$30 / Month</h1>
+
+            <p>✔ 12 Live Classes</p>
+            <p>✔ 30 Minutes Each</p>
+            <p>✔ Monthly Progress</p>
+            <p>✔ WhatsApp Support</p>
+            <a href="#trial" class="btn-primary">
+             Enroll Now
+            </a>
+
+        </div>
+</div>
+</section>
+
+
+    <div class="testimonial-container">
+
+        <div class="testimonial-card">
+            <div class="stars">
+                ⭐⭐⭐⭐⭐
+            </div>
+            <p>
+                "Excellent Quran classes. My children have improved their Tajweed a lot."
+            </p>
+            <h4>— Sarah, UK</h4>
+        </div>
+
+        <div class="testimonial-card">
+            <p>
+                "Very patient and qualified female teachers. Highly recommended."
+            </p>
+            <h4>— Ahmed, Canada</h4>
+        </div>
+
+        <div class="testimonial-card">
+            <p>
+                "Best online Quran academy. Flexible timings and excellent teaching."
+            </p>
+            <h4>— Fatima, USA</h4>
+        </div>
+
+    </div>
+
+</section>
+<section class="faq">
+
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="faq-item">
+        <button class="faq-question">
+            Do you offer a free trial class?
+        </button>
+
+        <div class="faq-answer">
+            <p>Yes! We offer one free trial class for every new student.</p>
+        </div>
+    </div>
+
+    <div class="faq-item">
+        <button class="faq-question">
+            Which countries do you teach?
+        </button>
+
+        <div class="faq-answer">
+            <p>We provide online Quran classes worldwide including Pakistan, UK, USA, Canada and Australia.</p>
+        </div>
+    </div>
+
+    <div class="faq-item">
+        <button class="faq-question">
+            Are female teachers available?
+        </button>
+
+        <div class="faq-answer">
+            <p>Yes, all our teachers are qualified female Quran teachers.</p>
+        </div>
+    </div>
+
+</section>
+<!-- ===== Contact Section ===== -->
+
+<section id="contact" data-aos="fade-left" class="contact">
+
+    <h2>Contact Us</h2>
+
+    <p class="contact-text">
+        Book your FREE Trial Class today.
+    </p>
+
+    <div class="contact-container">
+
+        <form method="POST" class="contact-form">
+              {% csrf_token %}
+
+            <input type="text" name="name" placeholder="Full Name" required>
+
+            <input type="email" name="email" placeholder="Email Address" required>
+
+            <input type="tel"name="phone" placeholder="Phone Number" required>
+
+            <input type="text" name="country" placeholder="Country" required>
+
+            <textarea name="message" rows="5" placeholder="Write Your Message"></textarea>
+
+            <button type="submit" class="btn-primary">
+                Send Message
+            </button>
+
+        </form>
+
+        <div class="contact-info">
+
+            <h3>Get In Touch</h3>
+
+            <p>📱 WhatsApp: +92 316 4064700</p>
+
+            <p>📧 www.saifashahid@gmail.com</p>
+
+            <p>🌍 Online Classes Worldwide</p>
+
+            <p>🕒 Flexible Class Timings</p>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ===== Footer ===== -->
+
+<footer>
+
+    <div class="footer-container">
+
+        <div class="footer-box">
+
+            <h3>Al Huda Online Quran Academy</h3>
+
+            <p>
+                Learn Quran Online with qualified female teachers from the comfort of your home.
+            </p>
+
+        </div>
+
+        <div class="footer-box">
+
+            <h3>Quick Links</h3>
+
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Courses</a></li>
+                <li><a href="#">Pricing</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+
+        </div>
+
+        <div class="footer-box">
+
+            <h3>Contact</h3>
+
+            <p>📱 +92 316 4064700</p>
+
+            <p>📧 www.saifashahid@gmail.com</p>
+
+            <p>🌍 Worldwide Online Classes</p>
+
+        </div>
+
+    </div>
+
+    <hr>
+
+    <p class="copyright">
+        © 2026 Al Huda Online Quran Academy. All Rights Reserved.
+    </p>
+
+</footer>
+<!-- ===== Floating WhatsApp Button ===== -->
+
+<a href="https://wa.me/923164064700"
+   class="whatsapp-float"
+   target="_blank">
+
+    <i class="fa-brands fa-whatsapp"></i>
+
+</a>
+<button id="topBtn">↑</button>
+    <script src="{% static 'js/script.js' %}"></script>
+   <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<script>
+AOS.init({
+    duration: 1000,
+    once: true,
+});
+</script>
+</body>
+</html>
