@@ -14,6 +14,7 @@ def home(request):
                 name=request.POST.get("name"),
                 email=request.POST.get("email"),
                 phone=request.POST.get("phone"),
+
                 country=request.POST.get("country"),
                 message=request.POST.get("message"),
             )
@@ -31,6 +32,15 @@ def home(request):
                 course=request.POST.get("course"),
                 preferred_time=request.POST.get("preferred_time"),
             )
+
+            request.post("http://localhost:5678/webhook-test/Quran Academy form", data={
+                "name": request.POST.get("name"),
+                 "email": request.POST.get("email"),
+                 "phone": request.POST.get("phone"),
+                 "country": request.POST.get("country"),
+                "course": request.POST.get("course"),
+                "preferred_time": request.POST.get("preferred_time"),
+              })
 
             messages.success(request, "Your free trial request has been submitted successfully!")
 
