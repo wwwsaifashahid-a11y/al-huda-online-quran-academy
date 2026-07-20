@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://al-huda-online-quran-academy.onrender.com/sitemap.xml

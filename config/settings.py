@@ -24,7 +24,7 @@ SECRET_KEY = 'django-insecure-682s(rv6%2!&km49=#@x6o=^!#r0+)wl)&-=xbpx+v7a)bez8a
 
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
-CSRF_TRUSTED_ORIGINS = []
+CSRF_TRUSTED_ORIGINS = ["https://al-huda-online-quran-academy.onrender.com",]
 
 ALLOWED_HOSTS = ["*"]
 
